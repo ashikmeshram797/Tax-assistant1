@@ -144,6 +144,13 @@ useEffect(() => {
       "Assessment Year": formData.assessmentYear,
       "Full Name": "Ashik Prakash Meshram" // 
     },
+    method: {
+        upi: true,
+        card: true,
+        netbanking: true,
+        wallet: true,
+        emi: false
+    },
       handler: async function (response: any) {
   try {
     const res = await api.post('/api/save-payment', {
