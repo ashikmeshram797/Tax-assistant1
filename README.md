@@ -213,6 +213,38 @@ This application is not an official Government of India income tax filing portal
 - Expand multilingual voice interaction.
 - Improve testing and deployment documentation.
 
+
+## 📸 Application Screenshots
+
+### 🔐 Login
+![Login](screenshots/login.png)
+
+
+### 🏠 Homepage
+![Homepage](screenshots/homepage.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🤖 AI Tax Chatbot
+![AI Tax Chatbot](screenshots/ai-chatbot.png)
+
+### 🧮 Tax Calculator
+![Tax Calculator](screenshots/tax-calculator.png)
+
+### 📄 ITR Filing
+![ITR Filing](screenshots/itr-filling.png)
+
+### 👨‍💼 Admin Panel
+![Admin Panel](screenshots/admin.png)
+
+### 💳 Payment
+![Payment](screenshots/payment.png)
+
+### 🧾 Payment Details
+![Payment Details](screenshots/payment-detials.png)
+
+
  ## Project Team
 
 This project was developed collaboratively by the following team members:
