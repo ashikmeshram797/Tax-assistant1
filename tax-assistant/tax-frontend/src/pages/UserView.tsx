@@ -1,10 +1,10 @@
 import "./UserView.css";
 
 const users = [
-  { id: 1, name: "Samir Mule", email: "samir@gmail.com", role: "Admin" },
-  { id: 2, name: "Ashik Meshram", email: "ashikmeshram797@gmail.com", role: "Admin" },
-  { id: 3, name: "Priya Patel", email: "priya@gmail.com", role: "User" },
-  { id: 4, name: "Rahul Verma", email: "rahul@gmail.com", role: "Moderator" },
+  { id: 1, name: " Ashik Meshram", email: " ashikmeshram797@gmail.com", role: "Admin" },
+  { id: 2, name: "Samir Mule", email: "samir@gmail.com", role: "Admin" },
+  { id: 3, name: "Pooja Age", email: "pooja@gmail.com", role: "User" },
+  { id: 4, name: "Vanshikha", email: "vanshikha@gmail.com", role: "Moderator" },
 ];
 
 function UserView() {
